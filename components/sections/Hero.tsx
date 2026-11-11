@@ -7,19 +7,16 @@ import Link from 'next/link';
 import {
   fadeInUp,
   fadeInUpFaint,
-  fadeInDown,
   fadeInScale,
   transitionDelayed,
   transitionScaleDelayed,
 } from '@/lib/animations/staggered-item';
 import { Container } from '../layout/Container';
-import HelmOverlay from '../hero/HelmOverlay';
 import { BoxPattern } from '../ui/BoxPattern';
 import { Button } from '../ui/Button';
 import { RatingCard } from '../ui/RatingCard';
-import { CometLine } from '../ui/CometLine';
+import { GridLine } from '../ui/GridLine';
 import { usePhotoReveal } from '../hero/usePhotoReveal';
-import { useTypewriterSequence } from '../hero/useTypewriter';
 
 // --- Photo dimension ---
 const MOBILE_W = 360;
@@ -27,13 +24,7 @@ const MOBILE_H = 470;
 const DESKTOP_W = 660;
 const DESKTOP_H = 873;
 
-const GREETING_WORDS = [
-  'Software Engineer',
-  'Frontend Developer',
-  'App Developer',
-  'React Developer',
-  'Lifelong Learner',
-];
+const ROLE_TEXT = 'Software Engineer, Frontend';
 
 const TITLE_TEXT = 'Building fast & interactive web experiences.';
 const SUBTITLE_TEXT =
@@ -47,7 +38,6 @@ const D_BUTTON = 0.8;
 const D_IMAGE = 1.0;
 const D_RATING = (D_IMAGE + 0.3) * 1000;
 const D_BOXPATTERN = D_IMAGE + 0.6;
-const D_HELM = D_IMAGE + 0.6;
 
 const renderTitle = (text: string) => {
   const keyword = 'interactive';
@@ -113,15 +103,6 @@ export function Hero() {
     handleMouseLeave,
   } = desktop;
 
-  const greetingWord = useTypewriterSequence({
-    words: GREETING_WORDS,
-    startDelay: 1200,
-    typeSpeed: 95,
-    deleteSpeed: 60,
-    pauseAfterType: 1800,
-    pauseAfterDelete: 400,
-  });
-
   return (
     <section
       id='hero'
@@ -132,18 +113,13 @@ export function Hero() {
         className='absolute top-0 bottom-0 w-px hidden md:block overflow-hidden'
         style={{ left: '26%' }}
       >
-        <CometLine direction='vertical' length={2000} delay={0} duration={5} />
+        <GridLine direction='vertical' length={2000} delay={0} />
       </div>
       <div
         className='absolute top-0 bottom-0 w-px hidden md:block overflow-hidden'
         style={{ left: '49%' }}
       >
-        <CometLine
-          direction='vertical'
-          length={2000}
-          delay={0.8}
-          duration={5}
-        />
+        <GridLine direction='vertical' length={2000} delay={0.8} />
       </div>
 
       {/* Vertical mobile lines */}
@@ -151,13 +127,13 @@ export function Hero() {
         className='absolute w-px md:hidden overflow-hidden'
         style={{ left: '75%', top: 81, height: 482 }}
       >
-        <CometLine direction='vertical' length={482} delay={0} duration={5} />
+        <GridLine direction='vertical' length={482} delay={0} />
       </div>
       <div
         className='absolute w-px md:hidden overflow-hidden'
         style={{ left: '51%', top: -12, height: 563 }}
       >
-        <CometLine direction='vertical' length={563} delay={0.5} duration={5} />
+        <GridLine direction='vertical' length={563} delay={0.5} />
       </div>
 
       {/* Horizontal desktop bottom line */}
@@ -165,12 +141,7 @@ export function Hero() {
         className='absolute bottom-0 h-px hidden md:block overflow-hidden'
         style={{ left: 0, right: 0 }}
       >
-        <CometLine
-          direction='horizontal'
-          length={1440}
-          delay={0.4}
-          duration={5}
-        />
+        <GridLine direction='horizontal' length={1440} delay={0.4} />
       </div>
 
       {/* Box pattern decoration */}
@@ -262,18 +233,13 @@ export function Hero() {
               initial='hidden'
               animate='visible'
               transition={transitionDelayed(D_GREETING)}
-              className='flex items-center gap-md lg:gap-xl'
+              className='flex items-start gap-md lg:gap-xl xl:items-center'
             >
-              <span className='h-px bg-neutral-25 w-5.25 lg:w-[clamp(1.31rem,7.92vw,7.13rem)]' />
+              <span className='mt-3.75 h-px shrink-0 bg-neutral-25 w-5.25 lg:mt-4.25 lg:w-[clamp(1.31rem,7.92vw,7.13rem)] xl:mt-0 xl:w-[clamp(1.31rem,calc(45.27vw-34rem),7.13rem)]' />
               <p className='text-md font-medium text-neutral-25 lg:text-xl'>
-                Hi, I am yusuf Arif{' '}
-                <span className='inline-block min-w-[1ch]'>
-                  {greetingWord}
-                  <span
-                    className='inline-block w-px bg-neutral-25 align-middle animate-blink ml-0.5'
-                    style={{ height: '0.85em' }}
-                  />
-                </span>
+                Hi, I am yusuf Arif
+                <span className='hidden xl:inline'> · </span>
+                <span className='block xl:inline'>{ROLE_TEXT}</span>
               </p>
             </motion.div>
 
@@ -311,9 +277,9 @@ export function Hero() {
               transition={transitionDelayed(D_BUTTON)}
               className='mt-10 md:mt-[clamp(2.5rem,0.1925rem+4.808vw,3.75rem)] w-full md:w-75'
             >
-              <Link href='#contact'>
+              <Link href='#portfolio'>
                 <Button className='w-full uppercase cursor-pointer'>
-                  Hire Me
+                  View projects
                 </Button>
               </Link>
             </motion.div>
@@ -388,17 +354,6 @@ export function Hero() {
                 style={{ width: '100%', height: '100%' }}
               />
             </div>
-
-            {/* Helm wireframe overlay */}
-            <motion.div
-              variants={fadeInDown}
-              initial='hidden'
-              animate='visible'
-              transition={transitionDelayed(D_HELM)}
-              className='absolute inset-0'
-            >
-              <HelmOverlay />
-            </motion.div>
 
             {/* Top-left triangle */}
             <div
@@ -494,17 +449,6 @@ export function Hero() {
             style={{ width: '100%', height: '100%' }}
           />
         </div>
-
-        {/* Helm wireframe overlay */}
-        <motion.div
-          variants={fadeInDown}
-          initial='hidden'
-          animate='visible'
-          transition={transitionDelayed(D_HELM)}
-          className='absolute inset-0'
-        >
-          <HelmOverlay />
-        </motion.div>
 
         {/* Top-left triangle */}
         <div

@@ -62,7 +62,6 @@ export function HashScroll() {
       const id = link?.getAttribute('href')?.slice(1);
       if (!id) return;
       e.preventDefault();
-      history.pushState(null, '', `#${id}`);
       scrollToId(id);
     };
     const cancel = () => {
@@ -73,7 +72,17 @@ export function HashScroll() {
     window.addEventListener('wheel', cancel, { passive: true });
     window.addEventListener('touchmove', cancel, { passive: true });
     window.addEventListener('keydown', cancel);
-    if (window.location.hash) scrollToId(window.location.hash.slice(1));
+
+    // --- Start at hero ---
+    history.scrollRestoration = 'manual';
+    if (window.location.hash) {
+      history.replaceState(
+        null,
+        '',
+        window.location.pathname + window.location.search
+      );
+    }
+    window.scrollTo(0, 0);
 
     return () => {
       cancelAnimationFrame(frame);

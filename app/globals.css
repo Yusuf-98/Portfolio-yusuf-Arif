@@ -286,27 +286,12 @@
   }
 }
 
-@keyframes draw-border-path {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-
 @keyframes shimmer-slide {
   from {
     transform: translateX(-100%) skewX(-15deg);
   }
   to {
     transform: translateX(250%) skewX(-15deg);
-  }
-}
-
-@keyframes card-shimmer-slide {
-  from {
-    transform: translateX(-100%) translateY(-100%) skewX(-15deg);
-  }
-  to {
-    transform: translateX(200%) translateY(200%) skewX(-15deg);
   }
 }
 
@@ -323,25 +308,4 @@
 
 .shimmer-run {
   animation: shimmer-slide 0.75s ease 0s 1 forwards;
-}
-
-/* --- Card shimmer --- */
-.card-shimmer-stripe {
-  width: 60%;
-  height: 200%;
-  position: absolute;
-  top: 0;
-  left: 0;
-  pointer-events: none;
-  background: linear-gradient(
-    135deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.2) 50%,
-    transparent 100%
-  );
-  transform: translateX(-100%) translateY(-100%) skewX(-15deg);
-}
-
-.card-shimmer-run {
-  animation: card-shimmer-slide 1.4s ease 0s 1 forwards;
 }

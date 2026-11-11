@@ -26,7 +26,7 @@ interface PortfolioCardProps {
   description: string;
   stack: string[];
   liveUrl: string;
-  repoUrl: string;
+  repoUrl?: string;
   onOpen: () => void;
   index?: number;
 }
@@ -113,15 +113,17 @@ export default function PortfolioCard({
         >
           Live demo ↗
         </a>
-        <a
-          href={repoUrl}
-          target='_blank'
-          rel='noopener noreferrer'
-          aria-label={`${title} source code on GitHub`}
-          className='text-neutral-25 transition-opacity hover:opacity-80'
-        >
-          GitHub ↗
-        </a>
+        {repoUrl && (
+          <a
+            href={repoUrl}
+            target='_blank'
+            rel='noopener noreferrer'
+            aria-label={`${title} source code on GitHub`}
+            className='text-neutral-25 transition-opacity hover:opacity-80'
+          >
+            GitHub ↗
+          </a>
+        )}
       </div>
     </motion.div>
   );

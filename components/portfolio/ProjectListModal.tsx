@@ -136,15 +136,17 @@ export default function ProjectListModal({
                             >
                               Live demo ↗
                             </a>
-                            <a
-                              href={project.repoUrl}
-                              target='_blank'
-                              rel='noopener noreferrer'
-                              aria-label={`${project.title} source code on GitHub`}
-                              className='inline-flex h-9 items-center rounded-full border border-neutral-800 px-4 text-xs font-bold text-neutral-25 transition-colors hover:border-neutral-25'
-                            >
-                              GitHub ↗
-                            </a>
+                            {project.repoUrl && (
+                              <a
+                                href={project.repoUrl}
+                                target='_blank'
+                                rel='noopener noreferrer'
+                                aria-label={`${project.title} source code on GitHub`}
+                                className='inline-flex h-9 items-center rounded-full border border-neutral-800 px-4 text-xs font-bold text-neutral-25 transition-colors hover:border-neutral-25'
+                              >
+                                GitHub ↗
+                              </a>
+                            )}
                           </div>
                         </div>
                       </li>

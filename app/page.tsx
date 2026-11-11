@@ -16,7 +16,7 @@ const personJsonLd = {
   '@type': 'Person',
   name: 'Yusuf Arif Rahman',
   alternateName: 'yusuf Arif',
-  jobTitle: 'Frontend Developer',
+  jobTitle: 'Software Engineer, Frontend',
   url: 'https://yusuf-arif.vercel.app',
   sameAs: [
     'https://www.linkedin.com/in/yusuf-ar/',

@@ -21,7 +21,7 @@ Built with Next.js, TypeScript, Tailwind CSS and Framer Motion.
 
 ## Features
 
-- **Hero**: typewriter role rotation and a photo reveal that follows the cursor on desktop; on touch screens a tap locks the reveal in place.
+- **Hero**: a photo reveal that follows the cursor on desktop; on touch screens a tap locks the reveal in place.
 - **Projects**: some of my live projects in a responsive grid. A card opens a detail dialog with a screenshot gallery, key features, tech stack, live demo and GitHub links, and previous/next navigation. A second dialog lists every project in one compact view.
 - **Accessible dialogs**: both dialogs are built on Radix Dialog, so focus is trapped inside, returns to the card that opened it, Escape closes it and the page behind does not scroll.
 - **Skills**: floating tech icons plus the full stack grouped by area (core, styling and UI, data and state, quality and delivery, design handoff).
@@ -138,14 +138,14 @@ Run it yourself with `npx lighthouse https://yusuf-arif.vercel.app --form-factor
 - **Only the navbar and hero render at load**: every section below the hero is in the server HTML (so search engines still read it) but stays hidden and is rendered on the client only when it comes within 600 px of the viewport. Navigation links reveal the sections first, so anchors still land exactly.
 - **Font**: Red Hat Display is self-hosted through `next/font` with a plain `sans-serif` fallback, which keeps the first layout of the hero text short.
 - **Hero photo**: separate WebP files for mobile and desktop, and only the one that matches the screen is loaded; the grayscale layer is a CSS filter rather than pixel work in JavaScript.
-- **Animation**: the helm wireframe animates with CSS keyframes instead of re-rendering React every frame, and decorative loops (floating buttons, glowing corners) only run within 200 px of the viewport.
+- **Animation**: decorative loops (floating buttons, glowing corners) only run within 200 px of the viewport.
 
 ## Project structure
 
 ```
 app/                  # Root layout, metadata, page and Open Graph image
 components/
-├── hero/             # Photo reveal and typewriter logic
+├── hero/             # Photo reveal logic
 ├── layout/           # Navbar, footer, container
 ├── portfolio/        # Project card, detail dialog and project list dialog
 ├── sections/         # One component per page section

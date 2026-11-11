@@ -15,13 +15,121 @@ export interface Project {
   highlights: string[];
   stack: string[];
   liveUrl: string;
-  repoUrl: string;
+  repoUrl?: string;
   frameRatio: number;
   gallery: ProjectImage[];
 }
 
 // --- Projects ---
 export const projects: Project[] = [
+  {
+    id: 0,
+    title: 'The Cliffs',
+    image: '/images/projects/the-cliffs.webp',
+    description:
+      'Bilingual website for a fictional cliffside resort, with scroll-driven storytelling on the home page.',
+    highlights: [
+      'Story told as a printed brochure with page-curl on desktop',
+      'Pinned villa classes and a page per villa with a fullscreen gallery',
+      'English and Indonesian versions of every page',
+      'Static export on Cloudflare Pages',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Cloudflare Pages'],
+    liveUrl: 'https://the-cliffs.pages.dev/en/',
+    frameRatio: 2.2,
+    gallery: [
+      {
+        src: '/images/projects/gallery/the-cliffs/hero.webp',
+        width: 1600,
+        height: 736,
+        alt: 'The Cliffs hero with the resort name over a misty limestone cliff',
+      },
+      {
+        src: '/images/projects/gallery/the-cliffs/story.webp',
+        width: 1600,
+        height: 736,
+        alt: 'The Cliffs story shown as an open printed brochure',
+      },
+      {
+        src: '/images/projects/gallery/the-cliffs/activities.webp',
+        width: 1600,
+        height: 736,
+        alt: 'The Cliffs activity tabs with accordion photos',
+      },
+      {
+        src: '/images/projects/gallery/the-cliffs/villas.webp',
+        width: 1600,
+        height: 736,
+        alt: 'The Cliffs pinned villa class on the home page',
+      },
+      {
+        src: '/images/projects/gallery/the-cliffs/villa-page.webp',
+        width: 1600,
+        height: 736,
+        alt: 'The Cliffs villa detail page',
+      },
+      {
+        src: '/images/projects/gallery/the-cliffs/mobile.webp',
+        width: 385,
+        height: 679,
+        alt: 'The Cliffs page on a phone',
+      },
+    ],
+  },
+  {
+    id: 7,
+    title: 'Arka Studio',
+    image: '/images/projects/arka.webp',
+    description:
+      'Website for a fictional architecture and interior studio, leading every visitor to a conversation on WhatsApp.',
+    highlights: [
+      'Services told as a scrolling stage on the home page',
+      'A page per service with scope, deliverables and starting price',
+      'Project case studies filtered by category',
+      'Lighthouse 99 on mobile and 100 on desktop',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Cloudflare Pages'],
+    liveUrl: 'https://arka-arsitektur.pages.dev',
+    frameRatio: 1.6,
+    gallery: [
+      {
+        src: '/images/projects/gallery/arka/home.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Arka Studio home page hero',
+      },
+      {
+        src: '/images/projects/gallery/arka/home-services.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Arka Studio services shown as a scrolling stage',
+      },
+      {
+        src: '/images/projects/gallery/arka/home-method.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Arka Studio six-step method on the home page',
+      },
+      {
+        src: '/images/projects/gallery/arka/home-projects.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Arka Studio selected projects',
+      },
+      {
+        src: '/images/projects/gallery/arka/project-detail.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Arka Studio project case study page',
+      },
+      {
+        src: '/images/projects/gallery/arka/mobile.webp',
+        width: 390,
+        height: 844,
+        alt: 'Arka Studio home page on a phone',
+      },
+    ],
+  },
   {
     id: 1,
     title: 'Sociality',

@@ -165,14 +165,16 @@ function ProjectDetail({
           >
             Live demo ↗
           </a>
-          <a
-            href={project.repoUrl}
-            target='_blank'
-            rel='noopener noreferrer'
-            className='inline-flex h-12 items-center justify-center rounded-full border border-neutral-800 px-6 text-sm font-bold text-neutral-25 transition-colors hover:border-neutral-25'
-          >
-            GitHub ↗
-          </a>
+          {project.repoUrl && (
+            <a
+              href={project.repoUrl}
+              target='_blank'
+              rel='noopener noreferrer'
+              className='inline-flex h-12 items-center justify-center rounded-full border border-neutral-800 px-6 text-sm font-bold text-neutral-25 transition-colors hover:border-neutral-25'
+            >
+              GitHub ↗
+            </a>
+          )}
         </div>
 
         {/* Project navigation */}
