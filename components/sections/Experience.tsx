@@ -20,18 +20,21 @@ const COMPARISON = [
     other:
       'Ownership, clear communication and deadlines met without micromanagement',
   },
-  { self: 'Automated tests', other: 'Changes ship with confidence' },
   {
-    self: 'CI on every repository',
-    other: 'Broken builds caught before they reach main',
+    self: 'Automated tests and CI on every repo',
+    other: 'Changes ship with confidence',
   },
   {
-    self: 'Lighthouse 90+ on mobile',
+    self: 'Lighthouse 96 to 100 on mobile',
     other: 'Fast pages for every user, better SEO',
   },
   {
-    self: 'Real REST API integration',
-    other: 'Ready to work with your backend from day one',
+    self: 'Frontend and backend',
+    other: 'Ready for frontend or full-stack work from day one',
+  },
+  {
+    self: 'A live platform built solo: bikinwebmu.com',
+    other: 'Proven to own a product from idea to production',
   },
 ];
 

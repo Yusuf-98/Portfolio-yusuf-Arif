@@ -38,8 +38,15 @@ const STACK = [
     ],
   },
   {
-    group: 'Styling & UI',
-    items: ['CSS', 'Tailwind CSS', 'Radix UI', 'shadcn/ui', 'Framer Motion'],
+    group: 'Styling & Design',
+    items: [
+      'CSS',
+      'Tailwind CSS',
+      'Radix UI',
+      'shadcn/ui',
+      'Framer Motion',
+      'Figma',
+    ],
   },
   {
     group: 'Data & State',
@@ -57,6 +64,7 @@ const STACK = [
     items: [
       'Vitest',
       'Testing Library',
+      'Playwright',
       'ESLint',
       'Lighthouse',
       'Git',
@@ -65,8 +73,8 @@ const STACK = [
     ],
   },
   {
-    group: 'Design Handoff',
-    items: ['Figma'],
+    group: 'Backend & Cloud',
+    items: ['Cloudflare', 'D1 (SQL)', 'R2', 'REST APIs'],
   },
 ];
 

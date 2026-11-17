@@ -24,11 +24,11 @@ const MOBILE_H = 470;
 const DESKTOP_W = 660;
 const DESKTOP_H = 873;
 
-const ROLE_TEXT = 'Software Engineer, Frontend';
+const ROLE_TEXT = 'Full-Stack Developer';
 
-const TITLE_TEXT = 'Building fast & interactive web experiences.';
+const TITLE_TEXT = 'Building fast, complete web products';
 const SUBTITLE_TEXT =
-  'I ship pixel-accurate React and Next.js apps — every project here scores 90+ on mobile Lighthouse.';
+  'I build full-stack React, Next.js and Cloudflare products — featured projects score 96 to 100 on mobile Lighthouse.';
 
 // --- Delay ---
 const D_GREETING = 0.2;
@@ -40,7 +40,7 @@ const D_RATING = (D_IMAGE + 0.3) * 1000;
 const D_BOXPATTERN = D_IMAGE + 0.6;
 
 const renderTitle = (text: string) => {
-  const keyword = 'interactive';
+  const keyword = 'complete';
   const idx = text.toLowerCase().indexOf(keyword);
   if (idx === -1) return <>{text}</>;
   return (

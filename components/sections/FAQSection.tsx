@@ -17,13 +17,13 @@ const faqData = [
     id: 1,
     question: 'What technologies do you specialize in?',
     answer:
-      'React and Next.js with TypeScript and Tailwind CSS, implementing designs from Figma or similar tools pixel-accurate. For data, I use TanStack Query with REST APIs, and Zustand or Redux Toolkit for client state.',
+      'React and Next.js with TypeScript and Tailwind CSS; Cloudflare Pages Functions, D1 (SQL) and R2 on the backend; TanStack Query, Zustand or Redux Toolkit for state; Vitest and Playwright for tests.',
   },
   {
     id: 2,
     question: 'Do you work on both design and development?',
     answer:
-      'I focus primarily on frontend development, translating UI/UX designs into responsive and interactive web experiences. However, I collaborate closely with designers to ensure a seamless user experience.',
+      "Yes. I design my own products, including every store and website design on bikinwebmu.com, and I also build pixel-accurate from a designer's Figma files.",
   },
   {
     id: 3,
@@ -35,13 +35,13 @@ const faqData = [
     id: 4,
     question: 'Are you open to full-time or contract roles?',
     answer:
-      "Yes, both. I'm looking for remote frontend roles and can adjust my working hours to overlap with your team's time zone.",
+      "Yes, both. I'm looking for remote full-stack or frontend roles and can adjust my working hours to overlap with your team's time zone.",
   },
   {
     id: 5,
     question: 'How do you approach a new project?',
     answer:
-      'I start from the available design, whether in Figma or a similar tool, and the API docs, then break the interface into reusable components, connect them to real data, and cover the key flows with tests and CI before deploying.',
+      "I start from the user's problem, the budget and the design, then break the product into reusable components and APIs, connect them to real data, and cover the key flows with tests and CI before deploying.",
   },
   {
     id: 6,

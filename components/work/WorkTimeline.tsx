@@ -31,9 +31,9 @@ const workData = [
   {
     id: 4,
     year: '2025 – Present',
-    title: 'Frontend Developer',
+    title: 'Full-Stack Developer',
     description:
-      'From Fortran at university to the modern web: started coding again through freeCodeCamp, graduated from an intensive frontend bootcamp with an A, earned freeCodeCamp certificates, and built the projects on this page.',
+      'From Fortran at university to the modern web: started coding again through freeCodeCamp, graduated from an intensive frontend bootcamp with an A, then built bikinwebmu.com and the projects on this page.',
   },
 ];
 

@@ -12,21 +12,21 @@ const services = [
     icon: '/icons/service-design-code.svg',
     title: 'Design-to-Code',
     description:
-      'Turning design specs from tools like Figma into responsive, pixel-accurate interfaces with React, Next.js and Tailwind CSS.',
+      'Designing interfaces myself, or turning Figma specs into responsive, pixel-accurate UI with React, Next.js and Tailwind CSS.',
   },
   {
     number: '02',
     icon: '/icons/service-data.svg',
-    title: 'Data-Driven Features',
+    title: 'Full-Stack Features',
     description:
-      'Building complete flows (authentication, forms, cart and checkout) on real REST APIs with TanStack Query.',
+      'Complete flows (checkout, admin panels, authentication) on REST APIs, with my own APIs and SQL databases on Cloudflare.',
   },
   {
     number: '03',
     icon: '/icons/service-quality.svg',
     title: 'Quality & Delivery',
     description:
-      'Shipping typed, tested code: TypeScript, automated tests and CI on every repo.',
+      'Typed, tested code: TypeScript, unit and visual tests, CI on every repo.',
   },
 ];
 
@@ -68,7 +68,7 @@ export function Services() {
               transition={transitionDelayed(D_DESC)}
               className='text-md md:text-sec-body font-medium text-neutral-400 md:max-w-126 md:text-right'
             >
-              Precise interfaces, reliable data flows, and code that is easy to
+              Polished interfaces, solid backends, and code that is easy to
               maintain.
             </motion.p>
           </div>

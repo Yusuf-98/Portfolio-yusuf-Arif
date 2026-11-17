@@ -155,12 +155,12 @@ export function About() {
             transition={transitionDelayed(D_TEXT)}
             className='text-md md:text-sec-body font-medium tracking-t-none text-neutral-400 text-center w-full md:max-w-249'
           >
-            Learning is how I&apos;m wired, and frontend development is where I put
-            it to work. I care about the details that make an interface feel right:
-            matching the design to the pixel, keeping it fast on a mid-range phone,
-            and handling the slow, empty and error states that real APIs produce. I
-            work with React, Next.js and JavaScript/TypeScript, and I back my code
-            with automated tests and CI. Based in Indonesia.
+            Learning is how I&apos;m wired, and building complete web products is
+            where I put it to work. My main project is bikinwebmu.com, my own
+            platform of online stores and websites for Indonesia&apos;s small
+            sellers, with marketplace-grade features at a near-zero running cost.
+            I work with React, Next.js, TypeScript and Cloudflare, backed by
+            automated tests and CI. Based in Indonesia.
           </motion.p>
 
           {/* Mobile images */}
