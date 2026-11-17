@@ -23,11 +23,59 @@ export interface Project {
 // --- Projects ---
 export const projects: Project[] = [
   {
+    id: 8,
+    title: 'bikinwebmu.com',
+    image: '/images/projects/bikinwebmu.webp',
+    description:
+      "My own platform of online stores and business websites for Indonesia's small sellers, with marketplace-grade features at a near-zero running cost.",
+    highlights: [
+      'A new store or website goes live in minutes with two commands',
+      '7 store designs and 4 tiers from one codebase',
+      'Checkout with automatic shipping rates, seller admin from a phone',
+      'Visual tests in CI, one-command release and rollback',
+    ],
+    stack: ['Next.js', 'TypeScript', 'Cloudflare', 'Tailwind CSS', 'Playwright'],
+    liveUrl: 'https://bikinwebmu.com',
+    frameRatio: 1.6,
+    gallery: [
+      {
+        src: '/images/projects/gallery/bikinwebmu/store-home.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Online store design 7 home page',
+      },
+      {
+        src: '/images/projects/gallery/bikinwebmu/store-catalogue.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Online store design 7 catalogue',
+      },
+      {
+        src: '/images/projects/gallery/bikinwebmu/store-product.webp',
+        width: 1440,
+        height: 900,
+        alt: 'Online store design 7 product page',
+      },
+      {
+        src: '/images/projects/gallery/bikinwebmu/store-mobile.webp',
+        width: 390,
+        height: 844,
+        alt: 'Online store design 7 on a phone',
+      },
+      {
+        src: '/images/projects/gallery/bikinwebmu/designs.webp',
+        width: 1440,
+        height: 900,
+        alt: 'bikinwebmu.com gallery of store and website designs',
+      },
+    ],
+  },
+  {
     id: 0,
     title: 'The Cliffs',
     image: '/images/projects/the-cliffs.webp',
     description:
-      'Bilingual website for a fictional cliffside resort, with scroll-driven storytelling on the home page.',
+      'Bilingual resort website, the custom premium example of bikinwebmu.com, with scroll-driven storytelling on the home page.',
     highlights: [
       'Story told as a printed brochure with page-curl on desktop',
       'Pinned villa classes and a page per villa with a fullscreen gallery',
@@ -81,7 +129,7 @@ export const projects: Project[] = [
     title: 'Arka Studio',
     image: '/images/projects/arka.webp',
     description:
-      'Website for a fictional architecture and interior studio, leading every visitor to a conversation on WhatsApp.',
+      'Architecture studio website, a bikinwebmu.com template any studio can use, leading every visitor to WhatsApp.',
     highlights: [
       'Services told as a scrolling stage on the home page',
       'A page per service with scope, deliverables and starting price',
