@@ -1,4 +1,4 @@
-# yusuf Arif — Frontend Developer Portfolio
+# yusuf Arif — Full-Stack Developer Portfolio
 
 [![CI](https://github.com/Yusuf-98/Portfolio-yusuf-Arif/actions/workflows/ci.yml/badge.svg)](https://github.com/Yusuf-98/Portfolio-yusuf-Arif/actions/workflows/ci.yml)
 
