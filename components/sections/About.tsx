@@ -56,7 +56,7 @@ export function About() {
                 transition={transitionDelayed(D_TITLE_1)}
                 className='text-display-md md:text-sec-title lg:text-display-2xl tracking-t-none font-extrabold text-neutral-25 text-center w-full z-2'
               >
-                CRAFTING SEAMLESS
+                FROM RUNNING COMPANIES
               </motion.h2>
 
               {/* About Description */}
@@ -68,8 +68,8 @@ export function About() {
                 transition={transitionDelayed(D_TITLE_2)}
                 className='text-display-md md:text-sec-title font-extrabold text-primary-200 text-center w-full md:max-w-[73.65%] z-3'
               >
-                HIGH-PERFORMANCE WEB{' '}
-                <span className='text-neutral-25'>EXPERIENCES</span>
+                TO SHIPPING{' '}
+                <span className='text-neutral-25'>PRODUCTS</span>
               </motion.h2>
 
               {/* Image 1 */}

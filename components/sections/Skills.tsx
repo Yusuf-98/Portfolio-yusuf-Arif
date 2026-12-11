@@ -132,7 +132,7 @@ export function Skills() {
                 transition={transitionDelayed(D_TITLE)}
                 className='text-display-md tracking-t-none font-extrabold text-neutral-25 md:text-sec-title'
               >
-                SKILLS THAT BRING IDEAS TO LIFE
+                THE STACK I SHIP WITH
               </motion.h2>
             </div>
 

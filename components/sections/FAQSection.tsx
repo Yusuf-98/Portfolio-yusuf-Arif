@@ -29,7 +29,7 @@ const faqData = [
     id: 3,
     question: 'Can you optimize an existing website for better performance?',
     answer:
-      'Yes! I can analyze, debug, and optimize websites to improve speed, accessibility, and SEO, using best practices like lazy loading, code splitting, and performance monitoring.',
+      'Yes. I measure first with Lighthouse and the Performance panel, then fix the biggest cause. On this portfolio, rendering the hero text visibly from the first paint and deferring non-critical scripts took mobile Lighthouse from the low 90s to 96-97.',
   },
   {
     id: 4,

@@ -217,7 +217,7 @@ export function Experience({ workRef }: ExperienceProps) {
                 transition={transitionDelayed(D_TITLE)}
                 className='text-display-md tracking-t-none font-extrabold text-neutral-25 md:text-sec-title'
               >
-                WHY CHOOSE ME?
+                WHAT I BRING TO A TEAM
               </motion.h2>
             </div>
 
