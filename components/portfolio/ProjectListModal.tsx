@@ -2,6 +2,7 @@
 
 import { useRef } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
 import * as Dialog from '@radix-ui/react-dialog';
 import type { Project } from '@/lib/data/projects';
@@ -136,6 +137,15 @@ export default function ProjectListModal({
                             >
                               Live demo ↗
                             </a>
+                            {project.caseStudyUrl && (
+                              <Link
+                                href={project.caseStudyUrl}
+                                aria-label={`${project.title} case study`}
+                                className='inline-flex h-9 items-center rounded-full border border-neutral-800 px-4 text-xs font-bold text-neutral-25 transition-colors hover:border-neutral-25'
+                              >
+                                Case study →
+                              </Link>
+                            )}
                             {project.repoUrl && (
                               <a
                                 href={project.repoUrl}

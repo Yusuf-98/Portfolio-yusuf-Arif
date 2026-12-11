@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { AnimatePresence, motion } from 'framer-motion';
 import * as Dialog from '@radix-ui/react-dialog';
 import type { Project } from '@/lib/data/projects';
@@ -165,6 +166,14 @@ function ProjectDetail({
           >
             Live demo ↗
           </a>
+          {project.caseStudyUrl && (
+            <Link
+              href={project.caseStudyUrl}
+              className='inline-flex h-12 items-center justify-center rounded-full border border-neutral-800 px-6 text-sm font-bold text-neutral-25 transition-colors hover:border-neutral-25'
+            >
+              Case study →
+            </Link>
+          )}
           {project.repoUrl && (
             <a
               href={project.repoUrl}

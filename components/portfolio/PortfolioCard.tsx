@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { transitionDelayed } from '@/lib/animations/staggered-item';
 
@@ -27,6 +28,7 @@ interface PortfolioCardProps {
   stack: string[];
   liveUrl: string;
   repoUrl?: string;
+  caseStudyUrl?: string;
   onOpen: () => void;
   index?: number;
 }
@@ -38,6 +40,7 @@ export default function PortfolioCard({
   stack,
   liveUrl,
   repoUrl,
+  caseStudyUrl,
   onOpen,
   index = 0,
 }: PortfolioCardProps) {
@@ -113,6 +116,15 @@ export default function PortfolioCard({
         >
           Live demo ↗
         </a>
+        {caseStudyUrl && (
+          <Link
+            href={caseStudyUrl}
+            aria-label={`${title} case study`}
+            className='text-neutral-25 transition-opacity hover:opacity-80'
+          >
+            Case study →
+          </Link>
+        )}
         {repoUrl && (
           <a
             href={repoUrl}

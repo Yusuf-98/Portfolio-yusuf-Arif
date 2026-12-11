@@ -16,6 +16,7 @@ export interface Project {
   stack: string[];
   liveUrl: string;
   repoUrl?: string;
+  caseStudyUrl?: string;
   frameRatio: number;
   gallery: ProjectImage[];
 }
@@ -35,7 +36,8 @@ export const projects: Project[] = [
       'Visual tests in CI, one-command release and rollback',
     ],
     stack: ['Next.js', 'TypeScript', 'Cloudflare', 'Tailwind CSS', 'Playwright'],
-    liveUrl: 'https://bikinwebmu.com',
+    liveUrl: 'https://bikinwebmu.com/desain',
+    caseStudyUrl: '/projects/bikinwebmu',
     frameRatio: 1.6,
     gallery: [
       {
@@ -359,61 +361,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 4,
-    title: 'Movie Explorer',
-    image: '/images/projects/movie.webp',
-    description:
-      'Movie discovery app on the TMDB API with trending titles, search, cast and trailers, and a persistent favorites list.',
-    highlights: [
-      'Trending and new-release rows with a featured hero',
-      'Search, movie details, cast and trailers',
-      'Favorites list that persists across sessions',
-      'Server state with TanStack Query, client state with Zustand',
-    ],
-    stack: ['React', 'TypeScript', 'TanStack Query', 'Zustand', 'Tailwind CSS'],
-    liveUrl: 'https://movie-app-by-yusuf-ar.vercel.app/',
-    repoUrl: 'https://github.com/Yusuf-98/Movie-Explorer-App',
-    frameRatio: 2.15,
-    gallery: [
-      {
-        src: '/images/projects/gallery/movie/home.webp',
-        width: 1280,
-        height: 600,
-        alt: 'Movie Explorer home hero',
-      },
-      {
-        src: '/images/projects/gallery/movie/trending.webp',
-        width: 1280,
-        height: 592,
-        alt: 'Movie Explorer trending row',
-      },
-      {
-        src: '/images/projects/gallery/movie/detail.webp',
-        width: 1280,
-        height: 596,
-        alt: 'Movie Explorer movie detail',
-      },
-      {
-        src: '/images/projects/gallery/movie/search.webp',
-        width: 1280,
-        height: 590,
-        alt: 'Movie Explorer search results',
-      },
-      {
-        src: '/images/projects/gallery/movie/favorites.webp',
-        width: 1280,
-        height: 591,
-        alt: 'Movie Explorer favorites list',
-      },
-      {
-        src: '/images/projects/gallery/movie/trailer.webp',
-        width: 1280,
-        height: 591,
-        alt: 'Movie Explorer trailer modal',
-      },
-    ],
-  },
-  {
     id: 5,
     title: 'Company Profile',
     image: '/images/projects/company-profile.webp',
@@ -459,56 +406,6 @@ export const projects: Project[] = [
         width: 1280,
         height: 586,
         alt: 'Company profile FAQ section',
-      },
-    ],
-  },
-  {
-    id: 6,
-    title: 'To-Do List',
-    image: '/images/projects/todo-list.webp',
-    description:
-      'To-do app in vanilla JavaScript with task priorities, progress tracking and localStorage persistence.',
-    highlights: [
-      'No framework and no build step',
-      'Task priorities with a live progress ring',
-      'Add, edit, complete and delete tasks',
-      'localStorage persistence with an initial Fetch API load',
-    ],
-    stack: [
-      'HTML',
-      'CSS',
-      'JavaScript',
-      'DOM API',
-      'Fetch API',
-      'LocalStorage',
-    ],
-    liveUrl: 'https://todo-list-by-yusuf-ar.vercel.app/',
-    repoUrl: 'https://github.com/Yusuf-98/Todo-List-by-Yusuf-AR',
-    frameRatio: 1.6,
-    gallery: [
-      {
-        src: '/images/projects/gallery/todo-list/progress.webp',
-        width: 607,
-        height: 879,
-        alt: 'To-do list with completed tasks and progress bar',
-      },
-      {
-        src: '/images/projects/gallery/todo-list/add-task.webp',
-        width: 653,
-        height: 857,
-        alt: 'To-do list adding a task with a priority dropdown',
-      },
-      {
-        src: '/images/projects/gallery/todo-list/edit-task.webp',
-        width: 647,
-        height: 839,
-        alt: 'To-do list editing a task inline',
-      },
-      {
-        src: '/images/projects/gallery/todo-list/empty-state.webp',
-        width: 659,
-        height: 871,
-        alt: 'To-do list empty state',
       },
     ],
   },

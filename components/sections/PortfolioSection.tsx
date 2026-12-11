@@ -96,6 +96,7 @@ export default function PortfolioSection() {
                   stack={item.stack}
                   liveUrl={item.liveUrl}
                   repoUrl={item.repoUrl}
+                  caseStudyUrl={item.caseStudyUrl}
                   onOpen={() => openProject(i)}
                   index={i}
                 />
@@ -144,6 +145,7 @@ export default function PortfolioSection() {
                   stack={item.stack}
                   liveUrl={item.liveUrl}
                   repoUrl={item.repoUrl}
+                  caseStudyUrl={item.caseStudyUrl}
                   onOpen={() => openProject(i + 3)}
                   index={i + 3}
                 />
@@ -163,6 +165,7 @@ export default function PortfolioSection() {
               stack={item.stack}
               liveUrl={item.liveUrl}
               repoUrl={item.repoUrl}
+              caseStudyUrl={item.caseStudyUrl}
               onOpen={() => openProject(i)}
               index={i}
             />
