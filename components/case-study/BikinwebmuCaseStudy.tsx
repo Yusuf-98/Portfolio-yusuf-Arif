@@ -8,9 +8,9 @@ import { Container } from '@/components/layout/Container';
 
 // --- Content ---
 const stats = [
-  { value: '40', label: 'business website designs' },
+  { value: '40', label: 'website designs in progress' },
+  { value: '5', label: 'website designs live' },
   { value: '7', label: 'online store designs' },
-  { value: '4', label: 'price tiers from one codebase' },
   { value: '300+', label: 'automated tests' },
 ];
 
@@ -30,7 +30,7 @@ const sections = [
 ];
 
 const built = [
-  'A website factory I engineered: every new design is built on shared foundations for API, build, layout and store logic, and goes live in minutes with two commands.',
+  'A website factory I engineered: every new design is built on shared foundations for API, build, layout and store logic, and goes live in minutes with two commands. Five are already live: equipment rental, architecture studio, spa, beauty salon and restaurant.',
   'One store engine that renders every store design across four price tiers; design and tier are chosen per store at build time, so every design gets every fix at once.',
   'Checkout with Indonesian addresses down to village level, automatic courier rates, bank transfer or QRIS.',
   'A seller admin panel that works from a phone: products, orders, shipping labels, store settings and a hero editor with live preview. Every save rebuilds the store automatically.',
