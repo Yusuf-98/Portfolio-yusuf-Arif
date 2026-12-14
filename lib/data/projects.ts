@@ -31,7 +31,7 @@ export const projects: Project[] = [
       "My own platform of online stores and business websites for Indonesia's small sellers, with marketplace-grade features at a near-zero running cost.",
     highlights: [
       'A new store or website goes live in minutes with two commands',
-      '7 store designs and 4 tiers from one codebase',
+      '7 store designs and 5 live website designs from one codebase',
       'Checkout with automatic shipping rates, seller admin from a phone',
       'Visual tests in CI, one-command release and rollback',
     ],
@@ -131,7 +131,7 @@ export const projects: Project[] = [
     title: 'Arka Studio',
     image: '/images/projects/arka.webp',
     description:
-      'Architecture studio website, a bikinwebmu.com template any studio can use, leading every visitor to WhatsApp.',
+      'Architecture studio website, a bikinwebmu.com design any studio can use, leading every visitor to WhatsApp.',
     highlights: [
       'Services told as a scrolling stage on the home page',
       'A page per service with scope, deliverables and starting price',
